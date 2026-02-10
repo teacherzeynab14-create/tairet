@@ -1,0 +1,7 @@
+{
+  "name": "المسلم الجزائري Elite Pro",
+  "description": "تطبيق إسلامي شامل للجزائريين يضم مواقيت الصلاة لـ 58 ولاية، المصحف برواية ورش، الأذكار، وإمام ذكي مدعوم بـ Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
